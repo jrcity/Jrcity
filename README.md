@@ -41,6 +41,9 @@ I bridge complex business logic with scalable, maintainable architecture.
 > *"He is a thoughtful and highly capable full-stack engineer who understands not only how to build features, but also how to think about scalability, maintainability, and real-world business requirements."*  
 > — **Eze Peter David**, Project Manager at **Vorbtech Innovative Solutions**
 
+> *"Very motivated mobile app developer. He was keen to execute tasks on a timely basis whilst taking in customer feedback. He also showed great teamwork skills by contributing in knowledge shares."*  
+> — **Kawu Musa Idris-Idah**, Founder at **Mufasa Algorithm**
+
 ---
 
 ## 🧠 About & Architectural Philosophy
@@ -138,6 +141,9 @@ Explore full architecture deep-dives and engineering decisions on **[jrcity.gith
 
 Essays on architecture, system design, and the real trade-offs behind production software — read more at **[jrcity.github.io/blog](https://jrcity.github.io/blog/)**:
 
+- **[Refreshing Tokens Without a Stampede: Support24's Axios Interceptor](https://jrcity.github.io/blog/support24-token-refresh-interceptor/)** · *React · TypeScript · Authentication*
+- **[One Interface, Three Payment Gateways: Cashworx's Payment Layer](https://jrcity.github.io/blog/cashworx-payment-gateway-architecture/)** · *Laravel · Payment Systems · Fintech*
+- **[One Shift, Many Workers: Modeling Aggregate Status in Support24](https://jrcity.github.io/blog/support24-multi-worker-shift-status/)** · *TypeScript · Node.js · MongoDB*
 - **[Designing RBAC That Survives Contact with Healthcare Reality](https://jrcity.github.io/blog/rbac-healthcare-platforms/)** · *Architecture · Security · Node.js*
 - **[Abstracting Payment Gateways with the Strategy Pattern](https://jrcity.github.io/blog/strategy-pattern-payment-gateways/)** · *Architecture · Laravel · Fintech*
 - **[In Defense of the Boring Monolith: Service Layers in Express](https://jrcity.github.io/blog/in-defense-of-the-boring-monolith/)** · *Node.js · Architecture · Leadership*
