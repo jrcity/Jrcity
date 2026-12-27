@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/jrcity/my-portfolio/main/public/images/me.jpg" alt="Redemption Jonathan" width="120" height="120" style="border-radius: 50%;" />
+<img src="https://jrcity.github.io/images/me.jpg" alt="Redemption Jonathan" width="120" height="120" style="border-radius: 50%;" />
 
 # Redemption Jonathan
 
