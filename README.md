@@ -35,8 +35,11 @@ I bridge complex business logic with scalable, maintainable architecture.
 
 </div>
 
-> *"Jonathan brings a CTO-level mindset to every project. His ability to architect scalable solutions while maintaining clean code is unparalleled. He doesn't just write code; he builds robust systems that stand the test of time."*  
-> — **Engineering Director**, Global Tech Enterprise
+> *"What stood out was how he treated design and engineering as one problem rather than two: the interface had to feel smooth, and the notification layer had to actually be dependable enough to back that experience up with real-time order and delivery updates."*  
+> — **Samuel Asuquo**, CEO at **Preneuxx**
+
+> *"He is a thoughtful and highly capable full-stack engineer who understands not only how to build features, but also how to think about scalability, maintainability, and real-world business requirements."*  
+> — **Eze Peter David**, Project Manager at **Vorbtech Innovative Solutions**
 
 ---
 
